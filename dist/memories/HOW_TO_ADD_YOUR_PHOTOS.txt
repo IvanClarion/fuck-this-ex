@@ -1,0 +1,18 @@
+HOW TO ADD YOUR OWN PHOTOS & WORDS
+==================================
+
+1. "What Are Forgotten" (Pictures of the two of you):
+   Drop your image files (.jpg, .jpeg, .png, .webp) into:
+     public/memories/forgotten/
+
+2. "What Still Remains" (Pictures of places you visited together):
+   Drop your image files (.jpg, .jpeg, .png, .webp) into:
+     public/memories/remains/
+
+3. Open:
+     src/data/memories.js
+   - Update `forgotten` with your image paths (e.g. "/memories/forgotten/photo1.jpg"), dates, and captions.
+   - Update `remains` with your place photos (e.g. "/memories/remains/cafe.jpg"), place names, and dates.
+   - Update `words` with the real sentences/promises that were said when you were together.
+
+The book automatically adds and balances pages no matter how many photos or quotes you include.
